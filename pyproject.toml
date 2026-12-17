@@ -4,7 +4,18 @@ version = "0.1.0"
 requires-python = ">=3.11"
 dependencies = [
     "chromadb",
+    "langchain>=1.7.0",
+    "langchain-ollama>=1.2.0",
+    "langchain-text-splitters>=1.2.0",
+    "llama-index-core>=0.14.26",
+    "llama-index-readers-file>=0.8.0",
     "pandas",
+    "pgvector>=0.5.1",
+    "pillow>=13.0.0",
+    "psycopg[binary]>=3.3.10",
+    "pymupdf>=2.2",
     "sentence-transformers",
     "streamlit",
+    "tiktoken>=0.14.0",
+    "transformers>=5.25.1",
 ]
