@@ -4,6 +4,9 @@ __pycache__/
 *.py[cod]
 .env
 .env.*
-data/
+models/
+data/models/
+*.gguf
+*.safetensors
 Logiquiz/
 resultats_recherche.txt

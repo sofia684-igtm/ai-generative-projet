@@ -1,0 +1,57 @@
+﻿Model,"BLEU
+EN DE EN FR
+- -",,"TrainingCost(FLOPs)
+EN DE EN FR
+- -"
+ByteNet[15],"2375
+.",,
+"Deep-Att + PosUnk [32]
+GNMT+RL[31]
+ConvS2S[8]
+MoE[26]","246
+.
+2516
+.
+2603
+.","392
+.
+3992
+.
+4046
+.
+4056
+.","10 1020
+. ·
+23 1019 14 1020
+. · . ·
+96 1018 15 1020
+. · . ·
+20 1019 12 1020
+. · . ·"
+"Deep-Att + PosUnk Ensemble [32]
+GNMT+RLEnsemble[31]
+ConvS2SEnsemble[8]","2630
+.
+2636
+.","404
+.
+4116
+.
+4129
+.","80 1020
+. ·
+18 1020 11 1021
+. · . ·
+77 1019 12 1021
+. · . ·"
+"Transformer(basemodel)
+Transformer(big)","273
+.
+284
+.","381
+.
+410
+.","3 3 1018
+. ·
+23 1019
+. ·"
